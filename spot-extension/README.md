@@ -1,3 +1,4 @@
+<img width="1213" height="640" alt="image" src="https://github.com/user-attachments/assets/dc2896e1-e626-4f6f-a3e0-7502d84ced5e" />
 # Spot — Visual AI Context & Permissions (Chrome Extension v0.5)
 
 A playful retro-comic browser extension that sits beside Gemini Chat (or any AI tab via Chrome/Brave's Side Panel) to give everyday users simple **Green (`Look`) / Red (`Off`)** control over what files, folders, and secrets leave their machine—**100% locally in your browser**, with zero servers, zero tracking, and zero build steps.
