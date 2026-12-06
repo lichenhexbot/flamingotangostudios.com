@@ -1,0 +1,169 @@
+{
+  "extName": {
+    "message": "Spot — Визуальный контекст и права для ИИ"
+  },
+  "extShortName": {
+    "message": "Spot"
+  },
+  "extDescription": {
+    "message": "Ретро-комикс панель для управления контекстом ИИ, зелёно-красных прав файлов, защиты от утечки ключей (Secret Guard) и безопасного экспорта папок. 100% локально."
+  },
+  "actionTitle": {
+    "message": "Открыть меню контекста Spot"
+  },
+  "headerTitle": {
+    "message": "Меню контекста Spot"
+  },
+  "copyTag": {
+    "message": "Копир."
+  },
+  "editIdTitle": {
+    "message": "Задать свой ID или сбросить на авто"
+  },
+  "customIdPlaceholder": {
+    "message": "Свой ID (пусто = авто)"
+  },
+  "btnSet": {
+    "message": "OK"
+  },
+  "btnAuto": {
+    "message": "Авто"
+  },
+  "pauseTitle": {
+    "message": "Пауза Spot"
+  },
+  "pauseActive": {
+    "message": "Защита и журнал активны"
+  },
+  "pauseResting": {
+    "message": "Spot на паузе (защита приостановлена)"
+  },
+  "pauseOff": {
+    "message": "Выкл"
+  },
+  "pausePaused": {
+    "message": "Пауза"
+  },
+  "secretGuardTitle": {
+    "message": "Защита ключей"
+  },
+  "secretGuardDesc": {
+    "message": "Ищет API/Git-ключи в файлах, папках и вставках"
+  },
+  "stateOn": {
+    "message": "ВКЛ"
+  },
+  "stateOff": {
+    "message": "ВЫКЛ"
+  },
+  "permissionsHeading": {
+    "message": "Права доступа"
+  },
+  "btnAddFile": {
+    "message": "+ Файл"
+  },
+  "btnAddFolder": {
+    "message": "+ Папка"
+  },
+  "btnAddBlock": {
+    "message": "+ Блок"
+  },
+  "sampleBannerText": {
+    "message": "Загружены примеры, чтобы сразу попробовать Spot."
+  },
+  "btnClear": {
+    "message": "Очистить"
+  },
+  "rulePlaceholder": {
+    "message": "напр. taxes.xlsx, Password DB, secret"
+  },
+  "btnLock": {
+    "message": "Закрыть"
+  },
+  "btnCancel": {
+    "message": "Отмена"
+  },
+  "emptyItems": {
+    "message": "Пока пусто. Нажмите + Файл, + Папка или + Блок выше!"
+  },
+  "tierOff": {
+    "message": "Блок"
+  },
+  "tierLook": {
+    "message": "Чтение"
+  },
+  "sampleTag": {
+    "message": "Пример"
+  },
+  "legendOff": {
+    "message": "исключено и заблокировано"
+  },
+  "legendLook": {
+    "message": "включено в пакет"
+  },
+  "btnSaveChatMd": {
+    "message": "Сохранить чат в Markdown (.md)"
+  },
+  "btnSaveChatMdSub": {
+    "message": "Для Obsidian и VS Code · выделение или весь чат Gemini"
+  },
+  "btnCopyContext": {
+    "message": "Копировать контекст"
+  },
+  "btnExportZip": {
+    "message": "Экспорт папки (.zip)"
+  },
+  "disclaimerNote": {
+    "message": "ИИ может ошибаться. Проверьте результат перед загрузкой в Antigravity."
+  },
+  "btnPermissionsLog": {
+    "message": "Журнал прав"
+  },
+  "btnBack": {
+    "message": "← Назад"
+  },
+  "emptyLog": {
+    "message": "Записей пока нет."
+  },
+  "secretModalBadge": {
+    "message": "⛔ ТРЕВОГА: КЛЮЧ"
+  },
+  "secretModalTitle": {
+    "message": "Обнаружен секретный ключ!"
+  },
+  "secretModalDesc": {
+    "message": "Spot нашёл возможный секретный ключ в файлах для экспорта. Проверьте перед отправкой:"
+  },
+  "secretExcludeBtn": {
+    "message": "Исключить файл(ы) и продолжить"
+  },
+  "secretProceedBtn": {
+    "message": "Всё равно продолжить"
+  },
+  "pillPaused": {
+    "message": "Spot: Пауза"
+  },
+  "pillOneFile": {
+    "message": "Spot: 1 файл"
+  },
+  "pillManyFiles": {
+    "message": "Spot: $COUNT$ файлов",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "drawerDockSide": {
+    "message": "В боковую"
+  },
+  "alertBlockedTitle": {
+    "message": "⛔ Spot заблокировал запрещённый элемент!"
+  },
+  "alertAllowOnce": {
+    "message": "Разрешить следующую вставку 1 раз"
+  },
+  "alertGotIt": {
+    "message": "Понятно"
+  }
+}

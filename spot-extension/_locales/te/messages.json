@@ -1,0 +1,169 @@
+{
+  "extName": {
+    "message": "Spot — విజువల్ AI కాంటెక్స్ట్ & అనుమతులు"
+  },
+  "extShortName": {
+    "message": "Spot"
+  },
+  "extDescription": {
+    "message": "AI చాట్‌ల కోసం రెట్రో కామిక్ కాంటెక్స్ట్ నియంత్రణ, గ్రీన్/రెడ్ ఫైల్ అనుమతులు, Secret Guard కీ స్కానర్ మరియు సురక్షిత ఫోల్డర్ ఎగుమతి. 100% లోకల్ & ప్రైవేట్."
+  },
+  "actionTitle": {
+    "message": "Spot కాంటెక్స్ట్ మెను తెరవండి"
+  },
+  "headerTitle": {
+    "message": "Spot కాంటెక్స్ట్ మెను"
+  },
+  "copyTag": {
+    "message": "కాపీ"
+  },
+  "editIdTitle": {
+    "message": "కస్టమ్ ID సెట్ చేయండి లేదా ఆటోకు రీసెట్ చేయండి"
+  },
+  "customIdPlaceholder": {
+    "message": "కస్టమ్ ID (ఆటో కోసం ఖాళీగా ఉంచండి)"
+  },
+  "btnSet": {
+    "message": "సెట్"
+  },
+  "btnAuto": {
+    "message": "ఆటో"
+  },
+  "pauseTitle": {
+    "message": "Spot పాజ్ చేయండి"
+  },
+  "pauseActive": {
+    "message": "రక్షణ & లాగ్ యాక్టివ్‌గా ఉన్నాయి"
+  },
+  "pauseResting": {
+    "message": "Spot విశ్రాంతిలో ఉంది (రక్షణ పాజ్)"
+  },
+  "pauseOff": {
+    "message": "ఆఫ్"
+  },
+  "pausePaused": {
+    "message": "పాజ్"
+  },
+  "secretGuardTitle": {
+    "message": "సీక్రెట్ గార్డ్"
+  },
+  "secretGuardDesc": {
+    "message": "ఫైళ్లు, ఫోల్డర్లు & పేస్ట్‌లలో API/Git కీలను స్కాన్ చేస్తుంది"
+  },
+  "stateOn": {
+    "message": "ఆన్"
+  },
+  "stateOff": {
+    "message": "ఆఫ్"
+  },
+  "permissionsHeading": {
+    "message": "అనుమతులు"
+  },
+  "btnAddFile": {
+    "message": "+ ఫైల్"
+  },
+  "btnAddFolder": {
+    "message": "+ ఫోల్డర్"
+  },
+  "btnAddBlock": {
+    "message": "+ బ్లాక్"
+  },
+  "sampleBannerText": {
+    "message": "వెంటనే Spot పరీక్షించడానికి నమూనాలు లోడ్ చేయబడ్డాయి."
+  },
+  "btnClear": {
+    "message": "క్లియర్"
+  },
+  "rulePlaceholder": {
+    "message": "ఉదా. taxes.xlsx, Password DB, secret"
+  },
+  "btnLock": {
+    "message": "లాక్"
+  },
+  "btnCancel": {
+    "message": "రద్దు"
+  },
+  "emptyItems": {
+    "message": "అంశాలు లేవు. పైన + ఫైల్, + ఫోల్డర్ లేదా + బ్లాక్ క్లిక్ చేయండి!"
+  },
+  "tierOff": {
+    "message": "ఆఫ్"
+  },
+  "tierLook": {
+    "message": "చూడు"
+  },
+  "sampleTag": {
+    "message": "నమూనా"
+  },
+  "legendOff": {
+    "message": "మినహాయించబడింది & బ్లాక్"
+  },
+  "legendLook": {
+    "message": "బండిల్‌లో చేర్చబడింది"
+  },
+  "btnSaveChatMd": {
+    "message": "చాట్‌ను Markdown (.md) గా సేవ్ చేయండి"
+  },
+  "btnSaveChatMdSub": {
+    "message": "Obsidian & VS Code సిద్ధం · ఎంపిక లేదా పూర్తి Gemini చాట్"
+  },
+  "btnCopyContext": {
+    "message": "కాంటెక్స్ట్ కాపీ"
+  },
+  "btnExportZip": {
+    "message": "ఫోల్డర్ ఎగుమతి (.zip)"
+  },
+  "disclaimerNote": {
+    "message": "AI తప్పులు చేయవచ్చు. Antigravity లో అప్‌లోడ్ చేసే ముందు మీ పనిని తనిఖీ చేయండి."
+  },
+  "btnPermissionsLog": {
+    "message": "అనుమతుల లాగ్"
+  },
+  "btnBack": {
+    "message": "← వెనక్కి"
+  },
+  "emptyLog": {
+    "message": "ఇంకా ఏ లాగ్ నమోదు కాలేదు."
+  },
+  "secretModalBadge": {
+    "message": "⛔ సీక్రెట్ గార్డ్ హెచ్చరిక"
+  },
+  "secretModalTitle": {
+    "message": "సున్నితమైన కీ గుర్తించబడింది!"
+  },
+  "secretModalDesc": {
+    "message": "ఎగుమతి ఫైళ్లలో సీక్రెట్ కీ కనిపించింది. షేర్ చేసే ముందు తనిఖీ చేయండి:"
+  },
+  "secretExcludeBtn": {
+    "message": "గుర్తించిన ఫైళ్లను తొలగించి కొనసాగండి"
+  },
+  "secretProceedBtn": {
+    "message": "అయినా కొనసాగండి"
+  },
+  "pillPaused": {
+    "message": "Spot: పాజ్"
+  },
+  "pillOneFile": {
+    "message": "Spot: 1 ఫైల్"
+  },
+  "pillManyFiles": {
+    "message": "Spot: $COUNT$ ఫైళ్లు",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "drawerDockSide": {
+    "message": "సైడ్ ప్యానెల్"
+  },
+  "alertBlockedTitle": {
+    "message": "⛔ Spot నిషేధిత అంశాన్ని బ్లాక్ చేసింది!"
+  },
+  "alertAllowOnce": {
+    "message": "తదుపరి పేస్ట్‌ను ఒకసారి అనుమతించు"
+  },
+  "alertGotIt": {
+    "message": "సరే"
+  }
+}

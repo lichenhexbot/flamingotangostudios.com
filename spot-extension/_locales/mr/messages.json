@@ -1,0 +1,169 @@
+{
+  "extName": {
+    "message": "Spot — व्हिज्युअल AI संदर्भ आणि परवानग्या"
+  },
+  "extShortName": {
+    "message": "Spot"
+  },
+  "extDescription": {
+    "message": "AI चॅटसाठी रेट्रो कॉमिक संदर्भ नियंत्रण, हिरव्या/लाल फाइल परवानग्या, Secret Guard की स्कॅनर आणि सुरक्षित फोल्डर निर्यात. 100% लोकल व खाजगी."
+  },
+  "actionTitle": {
+    "message": "Spot संदर्भ मेनू उघडा"
+  },
+  "headerTitle": {
+    "message": "Spot संदर्भ मेनू"
+  },
+  "copyTag": {
+    "message": "कॉपी"
+  },
+  "editIdTitle": {
+    "message": "कस्टम ID सेट करा किंवा ऑटोवर रीसेट करा"
+  },
+  "customIdPlaceholder": {
+    "message": "कस्टम ID (ऑटोसाठी रिकामे ठेवा)"
+  },
+  "btnSet": {
+    "message": "सेट"
+  },
+  "btnAuto": {
+    "message": "ऑटो"
+  },
+  "pauseTitle": {
+    "message": "Spot थांबवा"
+  },
+  "pauseActive": {
+    "message": "सुरक्षा व लॉग सक्रिय आहेत"
+  },
+  "pauseResting": {
+    "message": "Spot थांबलेला आहे (सुरक्षा बंद)"
+  },
+  "pauseOff": {
+    "message": "बंद"
+  },
+  "pausePaused": {
+    "message": "थांबले"
+  },
+  "secretGuardTitle": {
+    "message": "सीक्रेट गार्ड"
+  },
+  "secretGuardDesc": {
+    "message": "फाइल्स, फोल्डर्स आणि पेस्टमधील API/Git की तपासतो"
+  },
+  "stateOn": {
+    "message": "चालू"
+  },
+  "stateOff": {
+    "message": "बंद"
+  },
+  "permissionsHeading": {
+    "message": "परवानग्या"
+  },
+  "btnAddFile": {
+    "message": "+ फाइल"
+  },
+  "btnAddFolder": {
+    "message": "+ फोल्डर"
+  },
+  "btnAddBlock": {
+    "message": "+ ब्लॉक"
+  },
+  "sampleBannerText": {
+    "message": "लगेच वापरून पाहण्यासाठी नमुना नोंदी लोड केल्या आहेत."
+  },
+  "btnClear": {
+    "message": "काढा"
+  },
+  "rulePlaceholder": {
+    "message": "उदा. taxes.xlsx, Password DB, secret"
+  },
+  "btnLock": {
+    "message": "लॉक"
+  },
+  "btnCancel": {
+    "message": "रद्द करा"
+  },
+  "emptyItems": {
+    "message": "कोणत्याही नोंदी नाहीत. वरील + फाइल, + फोल्डर किंवा + ब्लॉक निवडा!"
+  },
+  "tierOff": {
+    "message": "बंद"
+  },
+  "tierLook": {
+    "message": "पहा"
+  },
+  "sampleTag": {
+    "message": "नमुना"
+  },
+  "legendOff": {
+    "message": "वगळलेले व अवरोधित"
+  },
+  "legendLook": {
+    "message": "बंडलमध्ये समाविष्ट"
+  },
+  "btnSaveChatMd": {
+    "message": "चॅट Markdown (.md) मध्ये सेव्ह करा"
+  },
+  "btnSaveChatMdSub": {
+    "message": "Obsidian व VS Code साठी तयार · निवड किंवा संपूर्ण Gemini चॅट"
+  },
+  "btnCopyContext": {
+    "message": "संदर्भ कॉपी करा"
+  },
+  "btnExportZip": {
+    "message": "फोल्डर निर्यात (.zip)"
+  },
+  "disclaimerNote": {
+    "message": "AI चुका करू शकतो. Antigravity वर अपलोड करण्यापूर्वी तुमचे काम तपासा."
+  },
+  "btnPermissionsLog": {
+    "message": "परवानगी लॉग"
+  },
+  "btnBack": {
+    "message": "← मागे"
+  },
+  "emptyLog": {
+    "message": "अद्याप कोणतीही नोंद नाही."
+  },
+  "secretModalBadge": {
+    "message": "⛔ सीक्रेट गार्ड इशारा"
+  },
+  "secretModalTitle": {
+    "message": "संवेदनशील की आढळली!"
+  },
+  "secretModalDesc": {
+    "message": "निर्यात होणाऱ्या फाइल्समध्ये संभाव्य गुप्त की आढळली आहे. शेअर करण्यापूर्वी तपासा:"
+  },
+  "secretExcludeBtn": {
+    "message": "चिन्हांकित फाइल्स वगळा व पुढे जा"
+  },
+  "secretProceedBtn": {
+    "message": "तरीही पुढे जा"
+  },
+  "pillPaused": {
+    "message": "Spot: थांबले"
+  },
+  "pillOneFile": {
+    "message": "Spot: 1 फाइल"
+  },
+  "pillManyFiles": {
+    "message": "Spot: $COUNT$ फाइल्स",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "drawerDockSide": {
+    "message": "साइड पॅनेल"
+  },
+  "alertBlockedTitle": {
+    "message": "⛔ Spot ने प्रतिबंधित घटक अडवला!"
+  },
+  "alertAllowOnce": {
+    "message": "पुढील पेस्टला एकदा परवानगी द्या"
+  },
+  "alertGotIt": {
+    "message": "समजले"
+  }
+}

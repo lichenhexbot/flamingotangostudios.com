@@ -1,0 +1,169 @@
+{
+  "extName": {
+    "message": "Spot — காட்சி AI சூழல் மற்றும் அனுமதிகள்"
+  },
+  "extShortName": {
+    "message": "Spot"
+  },
+  "extDescription": {
+    "message": "AI உரையாடல்களுக்கான ரெட்ரோ காமிக் சூழல் கட்டுப்பாடு, பச்சை/சிவப்பு கோப்பு அனுமதிகள், Secret Guard கீ ஸ்கேனர் மற்றும் பாதுகாப்பான கோப்புறை ஏற்றுமதி. 100% உள்ளூர்."
+  },
+  "actionTitle": {
+    "message": "Spot சூழல் மெனுவைத் திற"
+  },
+  "headerTitle": {
+    "message": "Spot சூழல் மெனு"
+  },
+  "copyTag": {
+    "message": "நகலெடு"
+  },
+  "editIdTitle": {
+    "message": "தனிப்பயன் ID அமை அல்லது தானியங்கிக்கு மீட்டமை"
+  },
+  "customIdPlaceholder": {
+    "message": "தனிப்பயன் ID (தானியங்கிக்கு காலியாக விடவும்)"
+  },
+  "btnSet": {
+    "message": "அமை"
+  },
+  "btnAuto": {
+    "message": "தானி"
+  },
+  "pauseTitle": {
+    "message": "Spot இடைநிறுத்து"
+  },
+  "pauseActive": {
+    "message": "பாதுகாப்பு & பதிவு செயலில் உள்ளது"
+  },
+  "pauseResting": {
+    "message": "Spot ஓய்வில் உள்ளது (பாதுகாப்பு நிறுத்தம்)"
+  },
+  "pauseOff": {
+    "message": "இல்லை"
+  },
+  "pausePaused": {
+    "message": "நிறுத்தம்"
+  },
+  "secretGuardTitle": {
+    "message": "ரகசியக் காவலர்"
+  },
+  "secretGuardDesc": {
+    "message": "கோப்புகள், கோப்புறைகள் & ஒட்டல்களில் API/Git கீகளைத் தேடும்"
+  },
+  "stateOn": {
+    "message": "இயக்கம்"
+  },
+  "stateOff": {
+    "message": "நிறுத்தம்"
+  },
+  "permissionsHeading": {
+    "message": "அனுமதிகள்"
+  },
+  "btnAddFile": {
+    "message": "+ கோப்பு"
+  },
+  "btnAddFolder": {
+    "message": "+ கோப்புறை"
+  },
+  "btnAddBlock": {
+    "message": "+ தடு"
+  },
+  "sampleBannerText": {
+    "message": "Spot-ஐ உடனே முயற்சிக்க மாதிரிகள் ஏற்றப்பட்டுள்ளன."
+  },
+  "btnClear": {
+    "message": "அழி"
+  },
+  "rulePlaceholder": {
+    "message": "எ.கா. taxes.xlsx, Password DB, secret"
+  },
+  "btnLock": {
+    "message": "பூட்டு"
+  },
+  "btnCancel": {
+    "message": "ரத்து"
+  },
+  "emptyItems": {
+    "message": "உருப்படிகள் இல்லை. மேலே + கோப்பு, + கோப்புறை அல்லது + தடு கிளிக் செய்யவும்!"
+  },
+  "tierOff": {
+    "message": "தடை"
+  },
+  "tierLook": {
+    "message": "பார்"
+  },
+  "sampleTag": {
+    "message": "மாதிரி"
+  },
+  "legendOff": {
+    "message": "தவிர்க்கப்பட்டது & தடுக்கப்பட்டது"
+  },
+  "legendLook": {
+    "message": "தொகுப்பில் சேர்க்கப்பட்டது"
+  },
+  "btnSaveChatMd": {
+    "message": "அரட்டையை Markdown (.md) ஆக சேமி"
+  },
+  "btnSaveChatMdSub": {
+    "message": "Obsidian & VS Code தயார் · தேர்வு அல்லது முழு Gemini அரட்டை"
+  },
+  "btnCopyContext": {
+    "message": "சூழலை நகலெடு"
+  },
+  "btnExportZip": {
+    "message": "கோப்புறை ஏற்றுமதி (.zip)"
+  },
+  "disclaimerNote": {
+    "message": "AI தவறு செய்யலாம். Antigravity-இல் பதிவேற்றுவதற்கு முன் உங்கள் பணியைச் சரிபார்க்கவும்."
+  },
+  "btnPermissionsLog": {
+    "message": "அனுமதி பதிவு"
+  },
+  "btnBack": {
+    "message": "← பின்செல்"
+  },
+  "emptyLog": {
+    "message": "இதுவரை எந்தப் பதிவும் இல்லை."
+  },
+  "secretModalBadge": {
+    "message": "⛔ ரகசியக் காவலர் எச்சரிக்கை"
+  },
+  "secretModalTitle": {
+    "message": "ரகசிய கீ கண்டறியப்பட்டது!"
+  },
+  "secretModalDesc": {
+    "message": "ஏற்றுமதி கோப்புகளில் ரகசிய கீ இருக்க வாய்ப்புள்ளது. பகிர்வதற்கு முன் சரிபார்க்கவும்:"
+  },
+  "secretExcludeBtn": {
+    "message": "குறிக்கப்பட்ட கோப்புகளை தவிர்த்து தொடரவும்"
+  },
+  "secretProceedBtn": {
+    "message": "இருப்பினும் தொடரவும்"
+  },
+  "pillPaused": {
+    "message": "Spot: நிறுத்தம்"
+  },
+  "pillOneFile": {
+    "message": "Spot: 1 கோப்பு"
+  },
+  "pillManyFiles": {
+    "message": "Spot: $COUNT$ கோப்புகள்",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "drawerDockSide": {
+    "message": "பக்கப் பலகை"
+  },
+  "alertBlockedTitle": {
+    "message": "⛔ தடைசெய்யப்பட்ட உருப்படியை Spot தடுத்தது!"
+  },
+  "alertAllowOnce": {
+    "message": "அடுத்த ஒட்டலை ஒருமுறை அனுமதி"
+  },
+  "alertGotIt": {
+    "message": "புரிந்தது"
+  }
+}

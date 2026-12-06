@@ -1,0 +1,169 @@
+{
+  "extName": {
+    "message": "Spot — ビジュアル AI コンテキスト＆権限管理"
+  },
+  "extShortName": {
+    "message": "Spot"
+  },
+  "extDescription": {
+    "message": "レトロコミック風のビジュアル AI コンテキスト管理。緑・赤のファイル制御、API/Gitキー検出（Secret Guard）、安全なフォルダZIP出力。100%ローカル処理。"
+  },
+  "actionTitle": {
+    "message": "Spot コンテキストメニューを開く"
+  },
+  "headerTitle": {
+    "message": "Spot コンテキストメニュー"
+  },
+  "copyTag": {
+    "message": "コピー"
+  },
+  "editIdTitle": {
+    "message": "カスタムIDを設定、または自動にリセット"
+  },
+  "customIdPlaceholder": {
+    "message": "カスタムID（空欄で自動）"
+  },
+  "btnSet": {
+    "message": "設定"
+  },
+  "btnAuto": {
+    "message": "自動"
+  },
+  "pauseTitle": {
+    "message": "Spot を一時停止"
+  },
+  "pauseActive": {
+    "message": "ガードレールとログが有効"
+  },
+  "pauseResting": {
+    "message": "Spot は休止中（ガード停止）"
+  },
+  "pauseOff": {
+    "message": "オフ"
+  },
+  "pausePaused": {
+    "message": "一時停止"
+  },
+  "secretGuardTitle": {
+    "message": "シークレットガード"
+  },
+  "secretGuardDesc": {
+    "message": "ファイル・フォルダ・貼付から API/Git キーを検出"
+  },
+  "stateOn": {
+    "message": "ON"
+  },
+  "stateOff": {
+    "message": "OFF"
+  },
+  "permissionsHeading": {
+    "message": "権限設定"
+  },
+  "btnAddFile": {
+    "message": "+ ファイル"
+  },
+  "btnAddFolder": {
+    "message": "+ フォルダ"
+  },
+  "btnAddBlock": {
+    "message": "+ 禁止"
+  },
+  "sampleBannerText": {
+    "message": "すぐに試せるサンプル項目を読み込みました。"
+  },
+  "btnClear": {
+    "message": "クリア"
+  },
+  "rulePlaceholder": {
+    "message": "例：taxes.xlsx、Password DB、秘密鍵"
+  },
+  "btnLock": {
+    "message": "ロック"
+  },
+  "btnCancel": {
+    "message": "キャンセル"
+  },
+  "emptyItems": {
+    "message": "項目がありません。上の + ファイル、+ フォルダ、+ 禁止 を押してください！"
+  },
+  "tierOff": {
+    "message": "禁止"
+  },
+  "tierLook": {
+    "message": "許可"
+  },
+  "sampleTag": {
+    "message": "例"
+  },
+  "legendOff": {
+    "message": "除外・ブロック"
+  },
+  "legendLook": {
+    "message": "バンドルに含める"
+  },
+  "btnSaveChatMd": {
+    "message": "チャットを Markdown (.md) で保存"
+  },
+  "btnSaveChatMdSub": {
+    "message": "Obsidian・VS Code 対応 · 選択範囲または Gemini 会話全体"
+  },
+  "btnCopyContext": {
+    "message": "コンテキストをコピー"
+  },
+  "btnExportZip": {
+    "message": "フォルダ出力 (.zip)"
+  },
+  "disclaimerNote": {
+    "message": "AI は間違えることがあります。Antigravity へアップロードする前に内容をご確認ください。"
+  },
+  "btnPermissionsLog": {
+    "message": "権限ログ"
+  },
+  "btnBack": {
+    "message": "← 戻る"
+  },
+  "emptyLog": {
+    "message": "まだ履歴はありません。"
+  },
+  "secretModalBadge": {
+    "message": "⛔ シークレット警告"
+  },
+  "secretModalTitle": {
+    "message": "機密キーが検出されました！"
+  },
+  "secretModalDesc": {
+    "message": "出力対象のファイル内に秘密鍵やAPIキーが見つかりました。共有前に確認してください："
+  },
+  "secretExcludeBtn": {
+    "message": "検出ファイルを除外して続行"
+  },
+  "secretProceedBtn": {
+    "message": "そのまま続行"
+  },
+  "pillPaused": {
+    "message": "Spot: 一時停止"
+  },
+  "pillOneFile": {
+    "message": "Spot: 1 ファイル"
+  },
+  "pillManyFiles": {
+    "message": "Spot: $COUNT$ ファイル",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "drawerDockSide": {
+    "message": "サイドパネル"
+  },
+  "alertBlockedTitle": {
+    "message": "⛔ Spot が禁止項目をブロックしました！"
+  },
+  "alertAllowOnce": {
+    "message": "次の貼付を1回だけ許可"
+  },
+  "alertGotIt": {
+    "message": "了解"
+  }
+}

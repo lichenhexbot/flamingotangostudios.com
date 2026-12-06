@@ -1,0 +1,169 @@
+{
+  "extName": {
+    "message": "Spot — Візуальний контекст і дозволи для ШІ"
+  },
+  "extShortName": {
+    "message": "Spot"
+  },
+  "extDescription": {
+    "message": "Ретро-комікс панель для керування контекстом ШІ, зелено-червоних дозволів файлів, захисту ключів (Secret Guard) та безпечного експорту папок. 100% локально."
+  },
+  "actionTitle": {
+    "message": "Відкрити меню контексту Spot"
+  },
+  "headerTitle": {
+    "message": "Меню контексту Spot"
+  },
+  "copyTag": {
+    "message": "Копіюв."
+  },
+  "editIdTitle": {
+    "message": "Задати власний ID або скинути на авто"
+  },
+  "customIdPlaceholder": {
+    "message": "Власний ID (порожньо = авто)"
+  },
+  "btnSet": {
+    "message": "OK"
+  },
+  "btnAuto": {
+    "message": "Авто"
+  },
+  "pauseTitle": {
+    "message": "Пауза Spot"
+  },
+  "pauseActive": {
+    "message": "Захист і журнал активні"
+  },
+  "pauseResting": {
+    "message": "Spot на паузі (захист призупинено)"
+  },
+  "pauseOff": {
+    "message": "Вимк"
+  },
+  "pausePaused": {
+    "message": "Пауза"
+  },
+  "secretGuardTitle": {
+    "message": "Захист ключів"
+  },
+  "secretGuardDesc": {
+    "message": "Шукає API/Git-ключі у файлах, папках і вставках"
+  },
+  "stateOn": {
+    "message": "УВІМК"
+  },
+  "stateOff": {
+    "message": "ВИМК"
+  },
+  "permissionsHeading": {
+    "message": "Дозволи"
+  },
+  "btnAddFile": {
+    "message": "+ Файл"
+  },
+  "btnAddFolder": {
+    "message": "+ Папка"
+  },
+  "btnAddBlock": {
+    "message": "+ Блок"
+  },
+  "sampleBannerText": {
+    "message": "Завантажено приклади, щоб одразу спробувати Spot."
+  },
+  "btnClear": {
+    "message": "Очистити"
+  },
+  "rulePlaceholder": {
+    "message": "напр. taxes.xlsx, Password DB, secret"
+  },
+  "btnLock": {
+    "message": "Закрити"
+  },
+  "btnCancel": {
+    "message": "Скасувати"
+  },
+  "emptyItems": {
+    "message": "Поки порожньо. Натисніть + Файл, + Папка або + Блок вище!"
+  },
+  "tierOff": {
+    "message": "Блок"
+  },
+  "tierLook": {
+    "message": "Читати"
+  },
+  "sampleTag": {
+    "message": "Приклад"
+  },
+  "legendOff": {
+    "message": "виключено та заблоковано"
+  },
+  "legendLook": {
+    "message": "включено до пакета"
+  },
+  "btnSaveChatMd": {
+    "message": "Зберегти чат у Markdown (.md)"
+  },
+  "btnSaveChatMdSub": {
+    "message": "Для Obsidian і VS Code · виділене або весь чат Gemini"
+  },
+  "btnCopyContext": {
+    "message": "Копіювати контекст"
+  },
+  "btnExportZip": {
+    "message": "Експорт папки (.zip)"
+  },
+  "disclaimerNote": {
+    "message": "ШІ може помилятися. Перевірте роботу перед завантаженням в Antigravity."
+  },
+  "btnPermissionsLog": {
+    "message": "Журнал дозволів"
+  },
+  "btnBack": {
+    "message": "← Назад"
+  },
+  "emptyLog": {
+    "message": "Записів поки немає."
+  },
+  "secretModalBadge": {
+    "message": "⛔ ТРИВОГА: КЛЮЧ"
+  },
+  "secretModalTitle": {
+    "message": "Виявлено секретний ключ!"
+  },
+  "secretModalDesc": {
+    "message": "Spot знайшов можливий секретний ключ у файлах для експорту. Перевірте перед надсиланням:"
+  },
+  "secretExcludeBtn": {
+    "message": "Виключити файл(и) і продовжити"
+  },
+  "secretProceedBtn": {
+    "message": "Все одно продовжити"
+  },
+  "pillPaused": {
+    "message": "Spot: Пауза"
+  },
+  "pillOneFile": {
+    "message": "Spot: 1 файл"
+  },
+  "pillManyFiles": {
+    "message": "Spot: $COUNT$ файлів",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "drawerDockSide": {
+    "message": "У бічну"
+  },
+  "alertBlockedTitle": {
+    "message": "⛔ Spot заблокував заборонений елемент!"
+  },
+  "alertAllowOnce": {
+    "message": "Дозволити наступну вставку 1 раз"
+  },
+  "alertGotIt": {
+    "message": "Зрозуміло"
+  }
+}

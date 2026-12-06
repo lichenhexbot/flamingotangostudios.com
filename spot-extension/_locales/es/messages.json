@@ -1,0 +1,169 @@
+{
+  "extName": {
+    "message": "Spot — Contexto Visual y Permisos para IA"
+  },
+  "extShortName": {
+    "message": "Spot"
+  },
+  "extDescription": {
+    "message": "Control visual estilo cómic retro para el contexto de IA, permisos Verde/Rojo por archivo o carpeta, escáner Secret Guard y exportación segura. 100% local y privado."
+  },
+  "actionTitle": {
+    "message": "Abrir el menú de contexto de Spot"
+  },
+  "headerTitle": {
+    "message": "Menú de contexto de Spot"
+  },
+  "copyTag": {
+    "message": "Copiar"
+  },
+  "editIdTitle": {
+    "message": "Establecer ID personalizado o volver a automático"
+  },
+  "customIdPlaceholder": {
+    "message": "ID personalizado (vacío = auto)"
+  },
+  "btnSet": {
+    "message": "Guardar"
+  },
+  "btnAuto": {
+    "message": "Auto"
+  },
+  "pauseTitle": {
+    "message": "Pausar Spot"
+  },
+  "pauseActive": {
+    "message": "Protección y registro activos"
+  },
+  "pauseResting": {
+    "message": "Spot en pausa (protección detenida)"
+  },
+  "pauseOff": {
+    "message": "No"
+  },
+  "pausePaused": {
+    "message": "Pausado"
+  },
+  "secretGuardTitle": {
+    "message": "Escudo de Secretos"
+  },
+  "secretGuardDesc": {
+    "message": "Escanea archivos, carpetas y pegados en busca de claves API/Git"
+  },
+  "stateOn": {
+    "message": "SÍ"
+  },
+  "stateOff": {
+    "message": "NO"
+  },
+  "permissionsHeading": {
+    "message": "Permisos"
+  },
+  "btnAddFile": {
+    "message": "+ Archivo"
+  },
+  "btnAddFolder": {
+    "message": "+ Carpeta"
+  },
+  "btnAddBlock": {
+    "message": "+ Bloquear"
+  },
+  "sampleBannerText": {
+    "message": "Ejemplos iniciales cargados para probar Spot al instante."
+  },
+  "btnClear": {
+    "message": "Limpiar"
+  },
+  "rulePlaceholder": {
+    "message": "ej. impuestos.xlsx, Password DB, clave"
+  },
+  "btnLock": {
+    "message": "Bloquear"
+  },
+  "btnCancel": {
+    "message": "Cancelar"
+  },
+  "emptyItems": {
+    "message": "Sin elementos. ¡Haz clic en + Archivo, + Carpeta o + Bloquear!"
+  },
+  "tierOff": {
+    "message": "Bloq."
+  },
+  "tierLook": {
+    "message": "Ver"
+  },
+  "sampleTag": {
+    "message": "Ejemplo"
+  },
+  "legendOff": {
+    "message": "excluido y bloqueado"
+  },
+  "legendLook": {
+    "message": "incluido en el paquete"
+  },
+  "btnSaveChatMd": {
+    "message": "Guardar chat en Markdown (.md)"
+  },
+  "btnSaveChatMdSub": {
+    "message": "Listo para Obsidian y VS Code · selección o chat completo"
+  },
+  "btnCopyContext": {
+    "message": "Copiar contexto"
+  },
+  "btnExportZip": {
+    "message": "Exportar carpeta (.zip)"
+  },
+  "disclaimerNote": {
+    "message": "La IA puede cometer errores. Revisa tu trabajo antes de subirlo a Antigravity."
+  },
+  "btnPermissionsLog": {
+    "message": "Registro de permisos"
+  },
+  "btnBack": {
+    "message": "← Volver"
+  },
+  "emptyLog": {
+    "message": "Sin actividad registrada aún."
+  },
+  "secretModalBadge": {
+    "message": "⛔ ALERTA DE SECRETOS"
+  },
+  "secretModalTitle": {
+    "message": "¡Clave sensible detectada!"
+  },
+  "secretModalDesc": {
+    "message": "Spot encontró posibles claves secretas en archivos listos para exportar. Revísalo antes de compartir:"
+  },
+  "secretExcludeBtn": {
+    "message": "Excluir archivo(s) y continuar"
+  },
+  "secretProceedBtn": {
+    "message": "Continuar de todos modos"
+  },
+  "pillPaused": {
+    "message": "Spot: Pausado"
+  },
+  "pillOneFile": {
+    "message": "Spot: 1 archivo"
+  },
+  "pillManyFiles": {
+    "message": "Spot: $COUNT$ archivos",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "drawerDockSide": {
+    "message": "Panel lateral"
+  },
+  "alertBlockedTitle": {
+    "message": "⛔ ¡Spot bloqueó un elemento restringido!"
+  },
+  "alertAllowOnce": {
+    "message": "Permitir el próximo pegado una vez"
+  },
+  "alertGotIt": {
+    "message": "Entendido"
+  }
+}

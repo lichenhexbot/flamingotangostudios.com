@@ -1,0 +1,169 @@
+{
+  "extName": {
+    "message": "Spot — 可视化 AI 上下文与权限管理"
+  },
+  "extShortName": {
+    "message": "Spot"
+  },
+  "extDescription": {
+    "message": "复古漫画风格的可视化 AI 上下文范围控制、红绿文件权限、密钥安全扫描及安全文件夹导出。100% 本地运行，保护隐私。"
+  },
+  "actionTitle": {
+    "message": "打开 Spot 上下文菜单"
+  },
+  "headerTitle": {
+    "message": "Spot 上下文菜单"
+  },
+  "copyTag": {
+    "message": "复制"
+  },
+  "editIdTitle": {
+    "message": "设置自定义 ID 或重置为自动"
+  },
+  "customIdPlaceholder": {
+    "message": "自定义 ID（留空则自动获取）"
+  },
+  "btnSet": {
+    "message": "设置"
+  },
+  "btnAuto": {
+    "message": "自动"
+  },
+  "pauseTitle": {
+    "message": "暂停 Spot"
+  },
+  "pauseActive": {
+    "message": "安全护栏与审计已开启"
+  },
+  "pauseResting": {
+    "message": "Spot 已暂停（护栏休眠中）"
+  },
+  "pauseOff": {
+    "message": "关闭"
+  },
+  "pausePaused": {
+    "message": "已暂停"
+  },
+  "secretGuardTitle": {
+    "message": "密钥守护"
+  },
+  "secretGuardDesc": {
+    "message": "扫描文件、文件夹和粘贴内容中的 API/Git 密钥"
+  },
+  "stateOn": {
+    "message": "开启"
+  },
+  "stateOff": {
+    "message": "关闭"
+  },
+  "permissionsHeading": {
+    "message": "权限列表"
+  },
+  "btnAddFile": {
+    "message": "+ 文件"
+  },
+  "btnAddFolder": {
+    "message": "+ 文件夹"
+  },
+  "btnAddBlock": {
+    "message": "+ 屏蔽"
+  },
+  "sampleBannerText": {
+    "message": "已加载示例条目，方便您立即体验 Spot。"
+  },
+  "btnClear": {
+    "message": "清除"
+  },
+  "rulePlaceholder": {
+    "message": "例如：taxes.xlsx、Password DB、密钥"
+  },
+  "btnLock": {
+    "message": "锁定"
+  },
+  "btnCancel": {
+    "message": "取消"
+  },
+  "emptyItems": {
+    "message": "暂无项目。请点击上方 + 文件、+ 文件夹 或 + 屏蔽！"
+  },
+  "tierOff": {
+    "message": "屏蔽"
+  },
+  "tierLook": {
+    "message": "可读"
+  },
+  "sampleTag": {
+    "message": "示例"
+  },
+  "legendOff": {
+    "message": "已排除并拦截"
+  },
+  "legendLook": {
+    "message": "包含在上下文包中"
+  },
+  "btnSaveChatMd": {
+    "message": "保存对话为 Markdown (.md)"
+  },
+  "btnSaveChatMdSub": {
+    "message": "适配 Obsidian 与 VS Code · 保存选中内容或完整 Gemini 对话"
+  },
+  "btnCopyContext": {
+    "message": "复制上下文"
+  },
+  "btnExportZip": {
+    "message": "导出文件夹 (.zip)"
+  },
+  "disclaimerNote": {
+    "message": "AI 可能会出错。上传到 Antigravity 之前请仔细核对您的内容。"
+  },
+  "btnPermissionsLog": {
+    "message": "权限日志"
+  },
+  "btnBack": {
+    "message": "← 返回"
+  },
+  "emptyLog": {
+    "message": "暂无操作记录。"
+  },
+  "secretModalBadge": {
+    "message": "⛔ 密钥守护警报"
+  },
+  "secretModalTitle": {
+    "message": "检测到敏感密钥！"
+  },
+  "secretModalDesc": {
+    "message": "Spot 在待导出的文件中发现疑似密钥。分享前请确认："
+  },
+  "secretExcludeBtn": {
+    "message": "排除风险文件并继续"
+  },
+  "secretProceedBtn": {
+    "message": "仍然继续"
+  },
+  "pillPaused": {
+    "message": "Spot：已暂停"
+  },
+  "pillOneFile": {
+    "message": "Spot：1 个文件"
+  },
+  "pillManyFiles": {
+    "message": "Spot：$COUNT$ 个文件",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "drawerDockSide": {
+    "message": "侧栏停靠"
+  },
+  "alertBlockedTitle": {
+    "message": "⛔ Spot 拦截了禁止项！"
+  },
+  "alertAllowOnce": {
+    "message": "仅允许下次粘贴一次"
+  },
+  "alertGotIt": {
+    "message": "知道了"
+  }
+}

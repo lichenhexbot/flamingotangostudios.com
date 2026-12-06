@@ -1,0 +1,169 @@
+{
+  "extName": {
+    "message": "Spot — Visual AI Context & Permissions"
+  },
+  "extShortName": {
+    "message": "Spot"
+  },
+  "extDescription": {
+    "message": "Retro comic visual context scoping, Green/Red file controls, Secret Guard key scanning, and safe folder export for AI chats. 100% local & private."
+  },
+  "actionTitle": {
+    "message": "Open Spot's Context Menu"
+  },
+  "headerTitle": {
+    "message": "Spot's Context Menu"
+  },
+  "copyTag": {
+    "message": "Copy"
+  },
+  "editIdTitle": {
+    "message": "Set custom ID or reset to auto"
+  },
+  "customIdPlaceholder": {
+    "message": "Custom ID (leave blank for auto)"
+  },
+  "btnSet": {
+    "message": "Set"
+  },
+  "btnAuto": {
+    "message": "Auto"
+  },
+  "pauseTitle": {
+    "message": "Pause Spot"
+  },
+  "pauseActive": {
+    "message": "Guardrails & audit active"
+  },
+  "pauseResting": {
+    "message": "Spot is resting (guardrails paused)"
+  },
+  "pauseOff": {
+    "message": "Off"
+  },
+  "pausePaused": {
+    "message": "Paused"
+  },
+  "secretGuardTitle": {
+    "message": "Secret Guard"
+  },
+  "secretGuardDesc": {
+    "message": "Scans files, folders & pastes for API/Git keys"
+  },
+  "stateOn": {
+    "message": "ON"
+  },
+  "stateOff": {
+    "message": "OFF"
+  },
+  "permissionsHeading": {
+    "message": "Permissions"
+  },
+  "btnAddFile": {
+    "message": "+ File"
+  },
+  "btnAddFolder": {
+    "message": "+ Folder"
+  },
+  "btnAddBlock": {
+    "message": "+ Block"
+  },
+  "sampleBannerText": {
+    "message": "Starter examples loaded so you can try Spot right away."
+  },
+  "btnClear": {
+    "message": "Clear"
+  },
+  "rulePlaceholder": {
+    "message": "e.g. taxes.xlsx, Password DB, client-secret"
+  },
+  "btnLock": {
+    "message": "Lock"
+  },
+  "btnCancel": {
+    "message": "Cancel"
+  },
+  "emptyItems": {
+    "message": "No items yet. Click + File, + Folder, or + Block above!"
+  },
+  "tierOff": {
+    "message": "Off"
+  },
+  "tierLook": {
+    "message": "Look"
+  },
+  "sampleTag": {
+    "message": "Sample"
+  },
+  "legendOff": {
+    "message": "excluded & blocked"
+  },
+  "legendLook": {
+    "message": "included in bundle"
+  },
+  "btnSaveChatMd": {
+    "message": "Save Chat to Markdown (.md)"
+  },
+  "btnSaveChatMdSub": {
+    "message": "Obsidian & VS Code ready · highlight or full Gemini chat"
+  },
+  "btnCopyContext": {
+    "message": "Copy Context"
+  },
+  "btnExportZip": {
+    "message": "Export Folder (.zip)"
+  },
+  "disclaimerNote": {
+    "message": "AI can make mistakes. Please check your work before uploading to Antigravity."
+  },
+  "btnPermissionsLog": {
+    "message": "Permissions Log"
+  },
+  "btnBack": {
+    "message": "← Back"
+  },
+  "emptyLog": {
+    "message": "No activity logged yet."
+  },
+  "secretModalBadge": {
+    "message": "⛔ SECRET GUARD ALERT"
+  },
+  "secretModalTitle": {
+    "message": "Sensitive Key Detected!"
+  },
+  "secretModalDesc": {
+    "message": "Spot found potential secret key(s) inside files queued for export. Review before sharing:"
+  },
+  "secretExcludeBtn": {
+    "message": "Exclude Flagged File(s) & Continue"
+  },
+  "secretProceedBtn": {
+    "message": "Proceed Anyway"
+  },
+  "pillPaused": {
+    "message": "Spot: Paused"
+  },
+  "pillOneFile": {
+    "message": "Spot: 1 file"
+  },
+  "pillManyFiles": {
+    "message": "Spot: $COUNT$ files",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "drawerDockSide": {
+    "message": "Dock Side"
+  },
+  "alertBlockedTitle": {
+    "message": "⛔ Spot Blocked an Off-Limits Item!"
+  },
+  "alertAllowOnce": {
+    "message": "Allow Next Paste Once"
+  },
+  "alertGotIt": {
+    "message": "Got it"
+  }
+}

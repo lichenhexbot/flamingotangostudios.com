@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="headerTitle">Spot's Context Menu</title>
+  <link rel="stylesheet" href="sidepanel.css" />
+</head>
+<body>
+  <div class="comic-frame" id="appRoot">
+    <!-- Top Header + Quick Controls -->
+    <header class="spot-header">
+      <div class="header-top">
+        <img src="icons/spot.svg" alt="Spot mascot" class="mascot-img" id="mascotImg" />
+        <div class="header-title-wrap">
+          <h1 class="header-title" data-i18n="headerTitle">Spot's Context Menu</h1>
+          <div class="status-pills">
+            <span class="audit-pill" id="liveCountPill">Spot: 2 files</span>
+            <div class="conv-group">
+              <button type="button" class="conv-pill" id="convIdBtn" title="Click to copy session/conversation ID">
+                <span id="convIdText">local:session</span>
+                <span class="copy-tag" data-i18n="copyTag">Copy</span>
+              </button>
+              <button type="button" class="conv-edit-btn" id="editConvBtn" data-i18n-title="editIdTitle" title="Set custom ID or reset to auto">✎</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Inline Custom Session/Conversation ID Editor -->
+      <form id="convEditForm" class="conv-edit-form hidden">
+        <input
+          type="text"
+          id="convEditInput"
+          data-i18n-placeholder="customIdPlaceholder"
+          placeholder="Custom ID (leave blank for auto)"
+          maxlength="80"
+        />
+        <button type="submit" class="mini-btn mini-btn-green" data-i18n="btnSet">Set</button>
+        <button type="button" class="mini-btn" id="convAutoBtn" data-i18n="btnAuto" title="Use automatic Gemini or local session ID">Auto</button>
+        <button type="button" class="mini-btn" id="convCancelBtn">&times;</button>
+      </form>
+
+      <!-- Compact Top Controls: Pause Spot & Secret Guard -->
+      <div class="top-controls">
+        <div class="control-row">
+          <div class="control-info">
+            <span class="control-name" data-i18n="pauseTitle">Pause Spot</span>
+            <span class="control-desc" id="pauseSubtext" data-i18n="pauseActive">Guardrails &amp; audit active</span>
+          </div>
+          <button type="button" class="comic-switch" id="pauseToggleBtn" aria-pressed="false">
+            <span id="pauseToggleText">Off</span>
+          </button>
+        </div>
+
+        <div class="control-row">
+          <div class="control-info">
+            <span class="control-name" data-i18n="secretGuardTitle">Secret Guard</span>
+            <span class="control-desc" data-i18n="secretGuardDesc">Scans files, folders &amp; pastes for API/Git keys</span>
+          </div>
+          <button type="button" class="pill-badge on" id="secretGuardBtn" aria-pressed="true">ON</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main View -->
+    <main id="mainView" class="panel-body">
+      <!-- Permissions Section -->
+      <section class="comic-section">
+        <div class="section-header">
+          <h2 data-i18n="permissionsHeading">Permissions</h2>
+          <div class="section-actions">
+            <button type="button" class="mini-btn" id="addFileBtn" data-i18n="btnAddFile">+ File</button>
+            <button type="button" class="mini-btn mini-btn-folder" id="addFolderBtn" data-i18n="btnAddFolder">+ Folder</button>
+            <button type="button" class="mini-btn mini-btn-red" id="addRuleBtn" data-i18n="btnAddBlock">+ Block</button>
+          </div>
+        </div>
+
+        <div class="sample-banner hidden" id="sampleBanner">
+          <span data-i18n="sampleBannerText">Starter examples loaded so you can try Spot right away.</span>
+          <button type="button" class="link-btn" id="clearSamplesBtn" data-i18n="btnClear">Clear</button>
+        </div>
+
+        <!-- Inline Add Off-Limits Rule Form -->
+        <form id="ruleForm" class="rule-form hidden">
+          <input
+            type="text"
+            id="ruleInput"
+            data-i18n-placeholder="rulePlaceholder"
+            placeholder="e.g. taxes.xlsx, Password DB, client-secret"
+            maxlength="80"
+            required
+          />
+          <button type="submit" class="mini-btn mini-btn-red" data-i18n="btnLock">Lock</button>
+          <button type="button" class="mini-btn" id="cancelRuleBtn" data-i18n="btnCancel">Cancel</button>
+        </form>
+
+        <input
+          type="file"
+          id="hiddenFileInput"
+          multiple
+          accept=".txt,.md,.markdown,.csv,.tsv,.json,.js,.mjs,.cjs,.ts,.tsx,.jsx,.py,.html,.htm,.css,.scss,.xml,.yml,.yaml,.toml,.ini,.log,.sql,.sh,.java,.go,.rs,.c,.cpp,.h,.rst,.org,.env"
+          class="hidden"
+        />
+
+        <input
+          type="file"
+          id="hiddenFolderInput"
+          webkitdirectory
+          directory
+          multiple
+          class="hidden"
+        />
+
+        <ul class="permission-list" id="permissionList" aria-label="Scoped files, folders, and rules">
+          <!-- Rendered by sidepanel.js -->
+        </ul>
+
+        <p class="tier-legend">
+          <strong class="t-off" data-i18n="tierOff">Off</strong> = <span data-i18n="legendOff">excluded &amp; blocked</span> &middot;
+          <strong class="t-look" data-i18n="tierLook">Look</strong> = <span data-i18n="legendLook">included in bundle</span>
+        </p>
+      </section>
+
+      <!-- Handoff Actions -->
+      <section class="comic-section handoff-section">
+        <button type="button" class="action-btn action-btn-md" id="saveChatMdBtn">
+          <span data-i18n="btnSaveChatMd">Save Chat to Markdown (.md)</span>
+          <span class="btn-sub" data-i18n="btnSaveChatMdSub">Obsidian &amp; VS Code ready &middot; highlight or full Gemini chat</span>
+        </button>
+
+        <div class="handoff-buttons">
+          <button type="button" class="action-btn action-btn-secondary" id="copyContextBtn" data-i18n="btnCopyContext">
+            Copy Context
+          </button>
+          <button type="button" class="action-btn action-btn-primary" id="exportZipBtn" data-i18n="btnExportZip">
+            Export Folder (.zip)
+          </button>
+        </div>
+
+        <p class="disclaimer-note" data-i18n="disclaimerNote">
+          AI can make mistakes. Please check your work before uploading to Antigravity.
+        </p>
+      </section>
+
+      <!-- Footer Button -->
+      <footer class="panel-footer">
+        <button type="button" class="log-btn" id="openLogBtn">
+          <span data-i18n="btnPermissionsLog">Permissions Log</span>
+          <span class="log-count" id="logCountBadge">1</span>
+        </button>
+      </footer>
+    </main>
+
+    <!-- Permissions Log View -->
+    <section id="logView" class="panel-body hidden" aria-label="Permissions audit log">
+      <div class="section-header">
+        <h2 data-i18n="btnPermissionsLog">Permissions Log</h2>
+        <div class="section-actions">
+          <button type="button" class="mini-btn" id="clearLogBtn" data-i18n="btnClear">Clear</button>
+          <button type="button" class="mini-btn mini-btn-dark" id="backFromLogBtn" data-i18n="btnBack">&larr; Back</button>
+        </div>
+      </div>
+      <ul class="log-list" id="logList"></ul>
+    </section>
+
+    <!-- Secret Guard Pre-Export Alert Modal -->
+    <div id="secretModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="secretModalTitle">
+      <div class="modal-card modal-card-danger">
+        <div class="modal-header">
+          <span class="modal-badge modal-badge-red" data-i18n="secretModalBadge">⛔ SECRET GUARD ALERT</span>
+          <h3 id="secretModalTitle" data-i18n="secretModalTitle">Sensitive Key Detected!</h3>
+        </div>
+        <p class="modal-desc" data-i18n="secretModalDesc">
+          Spot found potential secret key(s) inside files queued for export. Review before sharing:
+        </p>
+        <ul class="secret-findings-list" id="secretFindingsList"></ul>
+        <div class="modal-actions-stacked">
+          <button type="button" class="action-btn action-btn-safe" id="secretExcludeBtn" data-i18n="secretExcludeBtn">
+            Exclude Flagged File(s) &amp; Continue
+          </button>
+          <div class="modal-actions-row">
+            <button type="button" class="mini-btn" id="secretCancelBtn" data-i18n="btnCancel">Cancel</button>
+            <button type="button" class="mini-btn mini-btn-red" id="secretProceedBtn" data-i18n="secretProceedBtn">Proceed Anyway</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Comic Toast Notification -->
+    <div id="toast" class="comic-toast hidden" role="status" aria-live="polite"></div>
+  </div>
+
+  <script src="store.js"></script>
+  <script src="zip.js"></script>
+  <script src="sidepanel.js"></script>
+</body>
+</html>
